@@ -1,0 +1,154 @@
+id,offseason,stats_season,player,nationality,pos,age,team_prev,new_team,contract_years,total_value_usd_m,aav_usd_m,war_prev,war_type,source_url
+FA001,2024-25,2024,Juan Soto,D.R.,RF,25,NYY,New York Mets,15,765.0,51.0,8.0,batting,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA002,2025-26,2025,Kyle Tucker,USA,RF,28,CHC,Los Angeles Dodgers,4,240.0,60.0,4.5,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA003,2024-25,2024,Max Fried,USA,SP,30,ATL,New York Yankees,8,218.0,27.25,3.5,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA004,2025-26,2025,Dylan Cease,USA,SP,29,SDP,Toronto Blue Jays,7,210.0,30.0,1.0,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA005,2024-25,2024,Corbin Burnes,USA,SP,29,BAL,Arizona Diamondbacks,6,210.0,35.0,3.9,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA006,2024-25,2024,Willy Adames,D.R.,SS,28,MIL,San Francisco Giants,7,182.0,26.0,3.2,batting,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA007,2024-25,2024,Blake Snell,USA,SP,31,SFG,Los Angeles Dodgers,5,182.0,36.4,2.2,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA008,2025-26,2025,Alex Bregman,USA,3B,31,BOS,Chicago Cubs,5,175.0,35.0,3.7,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA009,2025-26,2025,Cody Bellinger,USA,LF,29,NYY,New York Yankees,5,162.5,32.5,5.0,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA010,2025-26,2025,Pete Alonso,USA,1B,30,NYM,Baltimore Orioles,5,155.0,31.0,3.3,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA011,2025-26,2025,Kyle Schwarber,USA,DH,32,PHI,Philadelphia Phillies,5,150.0,30.0,4.6,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA012,2025-26,2025,Ranger Suarez,Venezuela,SP,29,PHI,Boston Red Sox,5,130.0,26.0,4.8,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA013,2025-26,2025,Bo Bichette,USA,SS,27,TOR,New York Mets,3,126.0,42.0,3.4,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA014,2024-25,2024,Alex Bregman,USA,3B,30,HOU,Boston Red Sox,3,120.0,40.0,4.0,batting,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA015,2025-26,2025,Michael King,USA,SP,30,SDP,San Diego Padres,3,75.0,25.0,1.2,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA016,2024-25,2024,Sean Manaea,USA,SP,32,NYM,New York Mets,3,75.0,25.0,2.9,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA017,2025-26,2025,Edwin Diaz,P.R.,RP,31,NYM,Los Angeles Dodgers,3,69.0,23.0,3.0,Pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA018,2024-25,2024,Luis Severino,D.R.,SP,30,NYM,Athletics,3,67.0,22.33,1.7,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA019,2024-25,2024,Teoscar Hernández,D.R.,LF,31,LAD,Los Angeles Dodgers,3,66.0,22.0,4.1,batting,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA020,2024-25,2024,Yusei Kikuchi,Japan,SP,33,2TM,Los Angeles Angels,3,63.0,21.0,1.6,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA021,2024-25,2024,Nick Pivetta,CAN,SP,31,BOS,San Diego Padres,4,55.0,13.75,1.5,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA022,2024-25,2024,Michael Wacha,USA,SP,32,KCR,Kansas City Royals,3,51.0,17.0,3.1,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA023,2024-25,2024,Tyler O'Neill,CAN,LF,29,BOS,Baltimore Orioles,3,49.5,16.5,2.9,batting,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA024,2025-26,2025,Robert Suarez,Venezuela,RP,34,SDP,Atlanta Braves,3,45.0,15.0,2.1,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA025,2025-26,2025,Devin Williams,USA,RP,30,NYY,New York Mets,3,45.0,15.0,-0.3,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA026,2025-26,2025,Merrill Kelly,USA,SP,37,TEX,Arizona Diamondbacks,2,40.0,20.0,2.7,Pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA027,2025-26,2025,Jorge Polanco,D.R.,DH,31,SEA,New York Mets,2,40.0,20.0,2.5,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA028,2024-25,2024,Clay Holmes,USA,RP,31,NYY,New York Mets,3,38.0,12.67,0.6,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA029,2025-26,2025,Tyler Rogers,USA,RP,34,2TM,Toronto Blue Jays,3,37.0,12.33,2.4,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA030,2024-25,2024,Joc Pederson,USA,DH,32,ARI,Texas Rangers,2,37.0,18.5,2.8,batting,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA031,2024-25,2024,Nathan Eovaldi,USA,SP,34,TEX,Texas Rangers,3,35.0,11.67,1.8,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA032,2025-26,2025,Munetaka Murakami,Japan,3B,25,NA,Chicago White Sox,2,34.0,17.0,NA,Batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA033,2024-25,2024,Frankie Montas,D.R.,SP,31,2TM,New York Mets,2,34.0,17.0,0.6,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA034,2025-26,2025,Cody Ponce,USA,SP,31,NA,Toronto Blue Jays,3,30.0,10.0,NA,Pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA035,2025-26,2025,Ryan O'Hearn,USA,1B,31,2TM,Pittsburgh Pirates,2,29.0,14.5,2.5,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA036,2024-25,2024,Matthew Boyd,USA,SP,33,CLE,Chicago Cubs,2,29.0,14.5,0.7,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA037,2025-26,2025,Mike Yastrzemski,USA,LF,35,SFG,Atlanta Braves,2,23.0,11.5,2.8,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA038,2025-26,2025,Luke Weaver,USA,RP,31,NYY,New York Mets,2,22.0,11.0,0.8,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA039,2025-26,2025,Brad Keller,USA,RP,29,CHC,Philadelphia Phillies,2,22.0,11.0,1.5,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA040,2025-26,2025,Adrian Houser,USA,SP,32,2TM,San Francisco Giants,2,22.0,11.0,3.1,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA041,2024-25,2024,Blake Treinen,USA,RP,36,LAD,Los Angeles Dodgers,2,22.0,11.0,1.6,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA042,2024-25,2024,Walker Buehler,USA,SP,29,LAD,Boston Red Sox,1,21.05,21.05,-1.1,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA043,2025-26,2025,Seranthony Dominguez,D.R.,RP,31,TOR,Chicago White Sox,2,20.0,10.0,0.5,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA044,2025-26,2025,Ha-Seong Kim,South Korea,SS,29,2TM,Atlanta Braves,1,20.0,20.0,0.3,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA045,2025-26,2025,Emilio Pagán,USA,RP,34,CIN,Cincinnati Reds,2,20.0,10.0,1.9,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA046,2025-26,2025,Kyle Finnegan,USA,RP,33,2TM,Detroit Tigers,2,19.0,9.5,1.1,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA047,2025-26,2025,Chris Bassitt,USA,SP,36,TOR,Baltimore Orioles,1,18.5,18.5,2.2,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA048,2024-25,2024,Patrick Sandoval,USA,SP,27,LAA,Boston Red Sox,2,18.25,9.12,0.0,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA049,2024-25,2024,Michael Conforto,USA,LF,31,SFG,Los Angeles Dodgers,1,17.0,17.0,1.3,batting,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA050,2025-26,2025,Eugenio Suarez,Venezuela,3B,34,SEA,Cincinnati Reds,1,15.0,15.0,3.6,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA051,2024-25,2024,Charlie Morton,USA,SP,40,ATL,Baltimore Orioles,1,15.0,15.0,1.1,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA052,2024-25,2024,Gleyber Torres,Venezuela,2B,27,NYY,Detroit Tigers,1,15.0,15.0,1.9,batting,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA053,2024-25,2024,Yimi Garcia,D.R.,RP,33,2TM,Toronto Blue Jays,2,15.0,7.5,0.5,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA054,2025-26,2025,Danny Jansen,USA,C,30,2TM,Texas Rangers,2,14.5,7.25,2.8,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA055,2025-26,2025,Phil Maton,USA,RP,32,2TM,Chicago Cubs,2,14.5,7.25,1.4,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA056,2024-25,2024,Shane Bieber,USA,SP,29,CLE,Cleveland Guardians,1,14.0,14.0,0.7,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA057,2025-26,2025,Pete Fairbanks,USA,RP,31,TBR,Miami Marlins,1,13.0,13.0,1.2,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA058,2024-25,2024,Tomoyuki Sugano,Japan,SP,36,NA,Baltimore Orioles,1,13.0,13.0,NA,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA059,2025-26,2025,Dustin May,USA,SP,27,2TM,St. Louis Cardinals,1,12.5,12.5,-0.7,pitching,https://www.foxsports.com/articles/mlb/dustin-may-and-st-louis-cardinals-agree-to-125-million-1year-contract
+FA060,2024-25,2024,Paul Goldschmidt,USA,1B,36,STL,New York Yankees,1,12.5,12.5,1.4,batting,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA061,2025-26,2025,Marcell Ozuna,D.R.,DH,34,ATL,Pittsburgh Pirates,1,12.0,12.0,1.8,batting,https://www.espn.com/mlb/story/_/id/46845936/mlb-2025-26-free-agency-tracker-offseason-trades-moves
+FA062,2025-26,2025,Anthony Kay,USA,RP,30,NA,Chicago White Sox,2,12.0,6.0,NA,Pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA063,2024-25,2024,Carlos Santana,D.R.,1B,38,MIN,Cleveland Guardians,1,12.0,12.0,2.5,batting,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA064,2024-25,2024,Travis d'Arnaud,USA,C,35,ATL,Los Angeles Angels,2,12.0,6.0,1.1,batting,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA065,2024-25,2024,Aroldis Chapman,Cuba,RP,36,PIT,Boston Red Sox,1,10.75,10.75,0.4,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA066,2025-26,2025,Tyler Mahle,USA,SP,30,TEX,San Francisco Giants,1,10.0,10.0,2.2,pitching,https://www.mlb.com/news/tyler-mahle-giants-contract
+FA067,2025-26,2025,Zach Eflin,USA,SP,31,BAL,Baltimore Orioles,1,10.0,10.0,-0.4,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA068,2025-26,2025,Adolis Garcia,Cuba,RF,32,TEX,Philadelphia Phillies,1,10.0,10.0,2.7,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA069,2024-25,2024,Max Kepler,Germany,RF,31,MIN,Philadelphia Phillies,1,10.0,10.0,1.0,batting,https://6abc.com/post/mlb-free-agency-tracker-latest-2024-25-offseason-trades-moves/15493386/
+FA070,2024-25,2024,Jordan Romano,CAN,RP,31,TOR,Philadelphia Phillies,1,8.5,8.5,-0.3,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA071,2024-25,2024,Gary Sánchez,D.R.,DH,31,MIL,Baltimore Orioles,1,8.5,8.5,0.2,batting,https://www.mlb.com/orioles/news/gary-sanchez-contract-orioles
+FA072,2024-25,2024,Danny Jansen,USA,C,29,2TM,Tampa Bay Rays,1,8.5,8.5,0.7,batting,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA073,2025-26,2025,Gregory Soto,D.R.,RP,30,2TM,Pittsburgh Pirates,1,7.75,7.75,-0.1,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA074,2025-26,2025,Mike Soroka,CAN,SP,28,CHI,Arizona Diamondbacks,1,7.5,7.5,0.6,pitching,https://www.mlb.com/news/michael-soroka-diamondbacks-contract
+FA075,2025-26,2025,Cedric Mullins,USA,CF,30,2TM,Tampa Bay Rays,1,7.0,7.0,0.5,batting,https://www.mlb.com/amp/news/cedric-mullins-rays-deal.html
+FA076,2025-26,2025,Evan Phillips,USA,RP,30,LAD,Los Angeles Dodgers,1,6.5,6.5,0.4,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA077,2025-26,2025,Rob Refsnyder,South Korea,RF,34,BOS,Seattle Mariners,1,6.25,6.25,1.2,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA078,2025-26,2025,Aaron Civale,USA,SP,30,CHI,Athletics,1,6.0,6.0,0.1,Pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA079,2025-26,2025,Austin Hays,USA,LF,29,CIN,Chicago White Sox,1,6.0,6.0,0.8,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA080,2024-25,2024,Josh Bell,USA,1B,31,2TM,Washington Nationals,1,6.0,6.0,-0.3,batting,https://6abc.com/post/mlb-free-agency-tracker-latest-2024-25-offseason-trades-moves/15493386/
+FA081,2025-26,2025,Shawn Armstrong,USA,RP,34,TEX,Cleveland Guardians,1,5.5,5.5,1.5,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA082,2025-26,2025,Foster Griffin,USA,SP,30,NA,Washington Nationals,1,5.5,5.5,NA,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA083,2025-26,2025,Miguel Rojas,Venezuela,SS,36,LAD,Los Angeles Dodgers,1,5.5,5.5,2.1,batting,https://www.espn.com/mlb/story/_/id/46845936/mlb-2025-26-free-agency-tracker-offseason-trades-moves
+FA084,2025-26,2025,Lane Thomas,USA,CF,29,CLE,Kansas City Royals,1,5.25,5.25,-0.6,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA085,2025-26,2025,Tomoyuki Sugano,Japan,SP,35,BAL,Colorado Rockies,1,5.1,5.1,1.1,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA086,2025-26,2025,Kirby Yates,USA,RP,38,LAD,Los Angeles Angels,1,5.0,5.0,-0.5,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA087,2025-26,2025,Sean Newcomb,USA,RP,32,2TM,Chicago White Sox,1,4.5,4.5,1.8,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA088,2025-26,2025,Chris Paddack,USA,SP,29,2TM,Miami Marlins,1,4.0,4.0,0.2,pitching,https://www.mlb.com/news/chris-paddack-marlins-free-agent-contract
+FA089,2025-26,2025,Yoan Moncada,Cuba,3B,30,CWS,Los Angeles Angels,1,4.0,4.0,0.8,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA090,2025-26,2025,Jakob Junis,USA,RP,32,CLE,Texas Rangers,1,4.0,4.0,0.9,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA091,2025-26,2025,Drew Pomeranz,USA,RP,36,CHC,Los Angeles Angels,1,4.0,4.0,1.0,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA092,2025-26,2025,Hoby Milner,USA,RP,34,TEX,Chicago Cubs,1,3.75,3.75,-0.6,pitching,https://abc7chicago.com/post/sources-cubs-reliever-hoby-milner-reach-1-year-375m-deal/18276254/
+FA093,2024-25,2024,Thairo Estrada,Venezuela,2B,28,SFG,Colorado Rockies,1,3.25,3.25,-0.6,batting,https://www.mlb.com/news/thairo-estrada-contract-with-rockies
+FA094,2025-26,2025,Max Scherzer,USA,SP,40,TOR,Toronto Blue Jays,1,3.0,3.0,0.3,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA095,2025-26,2025,Tyler Kinley,USA,RP,34,2TM,Atlanta Braves,1,3.0,3.0,1.3,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA096,2025-26,2025,Mark Leiter Jr.,USA,RP,34,NYY,Athletics,1,3.0,3.0,-0.6,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA097,2025-26,2025,Jake Fraley,USA,RF,30,2TM,Tampa Bay Rays,1,3.0,3.0,0.4,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA098,2025-26,2025,James McCann,USA,C,35,ARI,Arizona Diamondbacks,1,2.75,2.75,1.0,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA099,2025-26,2025,Amed Rosario,D.R.,SS,30,WAS,New York Yankees,1,2.5,2.5,0.3,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA100,2025-26,2025,Ryan Yarbrough,USA,RP,33,NYY,New York Yankees,1,2.5,2.5,0.7,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA101,2024-25,2024,Kevin Newman,USA,SS,30,ARI,Los Angeles Angels,1,2.5,2.5,2.2,batting,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA102,2024-25,2024,Kyle Hendricks,USA,SP,34,CHC,Los Angeles Angels,1,2.5,2.5,-1.5,pitching,https://bleacherreport.com/articles/10145364-mlb-free-agent-tracker-2024-updates-on-all-the-latest-contract-signings-and-trades
+FA103,2025-26,2025,Miles Mikolas,USA,SP,36,STL,Washington Nationals,1,2.25,2.25,0.3,pitching,https://www.foxsports.com/articles/mlb/rhp-zack-littell-agrees-to-1year-contract-with-the-washington-nationals-ap-source-says
+FA104,2025-26,2025,Taylor Rogers,USA,RP,34,2TM,Minnesota Twins,1,2.0,2.0,0.3,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA105,2025-26,2025,Paul Blackburn,USA,RP,31,2TM,New York Yankees,1,2.0,2.0,-0.5,pitching,https://www.mlb.com/press-release/yankees-re-sign-rhp-paul-blackburn
+FA106,2025-26,2025,Jordan Romano,CAN,RP,32,PHI,Los Angeles Angels,1,2.0,2.0,-1.7,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA107,2025-26,2025,Gary Sanchez,D.R.,C,33,BAL,Milwaukee Brewers,1,1.75,1.75,-0.4,batting,https://www.mlb.com/twins/news/gary-sanchez-brewers-contract-2026
+FA108,2025-26,2025,John King,USA,RP,30,STL,Miami Marlins,1,1.5,1.5,-0.3,pitching,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA109,2025-26,2025,JJ Bleday,USA,CF,27,ATH,Cincinnati Reds,1,1.4,1.4,-0.5,batting,https://bleacherreport.com/articles/25309585-mlb-free-agent-tracker-2025-26-and-updates-all-latest-contract-signings-trades
+FA110,2025-26,2025,Zack Littell,USA,SP,29,2TM,Washington Nationals,1,7.0,7.0,3.3,pitching,https://www.mlb.com/news/washington-nationals-agree-to-terms-with-zack-littell
+FA111,2025-26,2025,Starling Marte,D.R.,DH,36,NYM,Kansas City Royals,1,2.0,2.0,1.0,batting,https://www.mlbtraderumors.com/2026/03/royals-sign-starling-marte.html
+FA112,2025-26,2025,Michael Conforto,USA,LF,32,LAD,Chicago Cubs,1,2.0,2.0,-0.7,batting,https://www.mlbtraderumors.com/2026/02/cubs-to-sign-michael-conforto.html
+FA113,2025-26,2025,Walker Buehler,USA,SP,30,2TM,San Diego Padres,1,1.5,1.5,-0.1,pitching,https://www.mlb.com/news/walker-buehler-padres-contract
+FA114,2025-26,2025,Ty France,USA,1B,30,2TM,San Diego Padres,1,1.35,1.35,1.0,batting,https://www.mlbtraderumors.com/2026/02/padres-to-sign-ty-france-to-minor-league-deal.html
+FA115,2025-26,2025,German Marquez,Venezuela,SP,30,COL,San Diego Padres,1,1.75,1.75,-1.2,pitching,https://www.mlbtraderumors.com/2026/02/padres-german-marquez-agree-to-one-year-contract.html
+FA116,2025-26,2025,Paul Sewald,USA,RP,35,2TM,Arizona Diamondbacks,1,1.5,1.5,-0.1,pitching,https://www.mlb.com/news/paul-sewald-d-backs-deal
+FA117,2025-26,2025,Kiké Hernández,P.R.,SS,34,LAD,Los Angeles Dodgers,1,4.5,4.5,-0.5,batting,https://www.mlb.com/news/enrique-hernandez-returns-to-dodgers
+FA118,2025-26,2025,Jordan Montgomery,USA,SP,32,ARI,Texas Rangers,1,1.25,1.25,NA,pitching,https://www.mlb.com/news/press-release-rangers-sign-lhp-jordan-montgomery-to-one-year-major-league-contract
+FA119,2025-26,2025,Austin Slater,USA,RF,33,TBR,Detroit Tigers,1,2.0,2.0,-0.1,batting,https://www.mlb.com/news/austin-slater-tigers-minor-league-contract
+FA120,2025-26,2025,Justin Verlander,USA,SP,42,SFG,Detroit Tigers,1,13,13,1.3,pitching,https://www.mlb.com/news/justin-verlander-free-agent-deal-tigers
+FA121,2025-26,2025,Jonah Heim,USA,C,30,TEX,Atlanta Braves,1,1.25,1.25,0.3,batting,https://www.mlb.com/news/jonah-heim-braves-free-agent-contract
+FA122,2025-26,2025,Nick Martinez,USA,SP,34,CIN,Tampa Bay Rays,1,13,13,2.2,pitching,https://www.foxsports.com/articles/mlb/rhp-nick-martinez-agrees-to-a-13-million-1year-contract-with-the-rays-ap-source-says
+FA123,2025-26,2025,Erick Fedde,USA,SP,32,3TM,Chicago White Sox,1,1.5,1.5,-0.7,pitching,https://www.mlb.com/mets/news/erick-fedde-white-sox-contract
+FA124,2025-26,2025,Isiah Kiner-Falefa,USA,SS,30,PIT,Boston Red Sox,1,6.0,6.0,1.5,batting,https://bleacherreport.com/articles/25388649-red-sox-isiah-kiner-falefa-reportedly-agree-contract-mlb-free-agency-updated-lineup
+FA125,2025-26,2025,Carlos Santana,D.R.,1B,39,2TM,Arizona Diamondbacks,1,2.0,2.0,1.2,batting,https://www.mlb.com/news/carlos-santana-d-backs-free-agent-contract
+FA126,2025-26,2025,Luis Arraez,Venezuela,1B,28,SDP,San Francisco Giants,1,12,12,1.4,batting,https://www.mlb.com/news/luis-arraez-free-agent-contract-giants
+FA127,2025-26,2025,Harrison Bader,USA,CF,31,2TM,San Francisco Giants,2,20.5,10.25,4.0,batting,https://www.mlb.com/news/harrison-bader-giants-free-agent-contract
+FA128,2025-26,2025,Craig Kimbrel,USA,RP,37,2TM,New York Mets,1,2.5,2.5,0.4,pitching,https://www.mlb.com/press-release/mets-sign-rhp-craig-kimbrel-and-c-austin-barnes-to-minor-league-deals
+FA129,2025-26,2025,Luis Garcia,D.R.,SP,28,HOU,New York Mets,1,1.75,1.75,0.2,pitching,https://www.cbssports.com/fantasy/baseball/news/mets-luis-garcia-gets-one-year-pact-from-mets
+FA130,2025-26,2025,Jorge Mateo,D.R.,SS,30,BAL,Atlanta Braves,1,1.0,1.0,-0.6,batting,https://www.foxsports.com/articles/mlb/jorge-mateo-and-atlanta-braves-agree-to-1-million-1year-contract
+FA131,2025-26,2025,Victor Caratini,P.R.,C,31,HOU,Minnesota Twins,2,14,7.0,0.9,batting,https://www.foxsports.com/articles/mlb/catcher-victor-caratini-and-twins-agree-to-a-14-million-2year-contract-ap-source-says
+FA132,2025-26,2025,J.T. Realmuto,USA,C,34,PHI,Philadelphia Phillies,3,45,15,2.5,batting,https://www.mlb.com/amp/news/j-t-realmuto-deal-with-phillies.html
+FA133,2025-26,2025,Willi Castro,P.R.,2B,28,CHI,Colorado Rockies,2,12.8,6.4,-0.1,batting,https://africa.espn.com/mlb/story/_/id/47622576/sources-rockies-willi-castro-agree-2-year-128m-deal
+FA134,2025-26,2025,Andy Ibanez,Cuba,SS,32,NYM,Los Angeles Dodgers,1,1.2,1.2,0.7,batting,https://www.mlb.com/news/andy-ibanez-dodgers-contract
+FA135,2025-26,2025,Kazuma Okamoto,Japan,3B,29,NA,Toronto Blue Jays,4,60,15,NA,batting,https://www.espn.com/mlb/story/_/id/46845936/mlb-2025-26-free-agency-tracker-offseason-trades-moves
+FA136,2025-26,2025,Tatsuya Imai,Japan,SP,27,NA,Houston Astros,3,63,21,NA,pitching,https://www.mlb.com/news/tatsuya-imai-experiencing-astros-culture
+FA137,2025-26,2025,Sung-mun Song,South Korea,2B,29,NA,San Diego Padres,4,15,3.75,NA,batting,https://www.espn.com/mlb/story/_/id/46845936/mlb-2025-26-free-agency-tracker-offseason-trades-moves
+FA138,2025-26,2025,Caleb Ferguson,USA,RP,28,2TM,Cincinnati Reds,1,4.5,4.5,1.0,pitching,https://www.mlb.com/amp/news/caleb-ferguson-signs-reds.html
+FA139,2025-26,2025,Josh Bell,USA,DH,32,WSN,Minnesota Twins,1,7.0,7.0,0.4,batting,https://www.mlb.com/twins/news/josh-bell-twins-contract
+FA140,2025-26,2025,Kenley Jansen,Curaçao,RP,37,LAA,Detroit Tigers,1,11,11,2.2,pitching,https://www.mlb.com/news/kenley-jansen-tigers-contract
+FA141,2025-26,2025,Alexis Diaz,P.R.,RP,29,ATL,Texas Rangers,1,1.0,1.0,-0.7,pitching,https://www.mlb.com/news/press-release-rangers-sign-rhp-alexis-diaz
+FA142,2025-26,2025,Christopher Morel,D.R.,LF,26,TBR,Miami Marlins,1,2.0,2.0,-0.3,batting,https://www.foxsports.com/articles/mlb/infielder-christopher-morel-and-marlins-finalize-2-million-1year-contract
+FA143,2025-26,2025,Steven Matz,USA,RP,34,2TM,Tampa Bay Rays,2,15,7.5,0.9,pitching,https://www.mlb.com/amp/news/steven-matz-rays-contract.html
+FA144,2024-25,2024,Justin Turner,USA,DH,39,2TM,Chicago Cubs,1,6.0,6.0,1.4,batting,https://www.mlb.com/cubs/press-release/press-releaase-cubs-agree-to-terms-with-inf-justin-turner
+FA145,2024-25,2024,Hye-seong Kim,South Korea,SS,26,NA,Los Angeles Dodgers,3,12.5,4.17,NA,batting,https://6abc.com/post/mlb-free-agency-tracker-latest-2024-25-offseason-trades-moves/15493386/
+FA146,2024-25,2024,Josh Rojas,USA,3B,31,SEA,Chicago White Sox,1,3.5,3.5,-1.5,batting,https://mlb.com/news/press-release-white-sox-agree-to-terms-on-one-year-contract-with-josh-rojas-designate-jake-amaya-for-assignment
+FA147,2024-25,2024,Andrew McCutchen,USA,DH,37,PIT,Pittsburgh Pirates,1,5.0,5.0,0.9,batting,https://www.mlb.com/amp/news/andrew-mccutchen-contract-with-pirates.html
+FA148,2024-25,2024,Christian Walker,USA,1B,33,ARI,Houston Astros,3,60,20,2.5,batting,https://6abc.com/post/mlb-free-agency-tracker-latest-2024-25-offseason-trades-moves/15493386/
+FA149,2024-25,2024,Gio Urshela,Colombia,3B,32,2TM,Athletics,1,2.15,2.15,0.6,batting,https://www.mlb.com/amp/news/gio-urshela-contract-athletics.html
+FA150,2024-25,2024,Jonathan Loáisiga,Nicaragua,RP,29,NYY,New York Yankees,1,5.0,5.0,0.3,pitching,https://www.nbcsports.com/mlb/news/loaisiga-guaranteed-5-million-in-1-year-deal-with-yankees-as-he-returns-from-tommy-john-surgery
+FA151,2024-25,2024,Mike Tauchman,USA,RF,33,CHC,Chicago White Sox,1,1.95,1.95,0.6,batting,https://mlb.com/news/press-release-white-sox-agree-to-terms-on-one-year-contract-with-mike-tauchman
+FA152,2024-25,2024,Alex Cobb,USA,SP,36,CLE,Detroit Tigers,1,15,15,0.2,pitching,https://www.mlb.com/news/alex-cobb-tigers-contract-free-agent
+FA153,2024-25,2024,Kyle Higashioka,USA,C,34,SDP,Texas Rangers,2,13.5,6.75,1.4,batting,https://www.mlb.com/news/kyle-higashioka-rangers-contract
